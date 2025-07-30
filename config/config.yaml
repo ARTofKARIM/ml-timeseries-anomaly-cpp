@@ -1,0 +1,11 @@
+data:
+  path: "data/timeseries.csv"
+  timestamp_col: "timestamp"
+  value_col: "value"
+detection:
+  method: "zscore"
+  zscore_threshold: 3.0
+  window_size: 50
+  ema_alpha: 0.3
+  isolation_forest_trees: 100
+  contamination: 0.05
